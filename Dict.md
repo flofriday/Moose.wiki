@@ -1,5 +1,7 @@
 Dicts are a generic datastructure and with that an exception as Moose doesn't allow you to define custom generic Classes.
 
+---
+
 ### `Dict[K, V].length() > Int`
 
 Returns the number of key-value pairs.

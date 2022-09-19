@@ -6,9 +6,13 @@ Strings are a sequence of letters enclosed by double quotes `"`. Moose does not 
 
 Returns a capitalized version of the string.
 
+---
+
 ### `String.contains(String) > Bool`
 
 Returns wether or not the string contains the other one.
+
+---
 
 ### `String.getItem(Int) > String`
 

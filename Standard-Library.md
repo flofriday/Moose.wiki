@@ -1,3 +1,5 @@
+The standard library contains a lot of useful functions and global variables. 
+
 ## Builtin variables
 
 ### `args: List[String]`

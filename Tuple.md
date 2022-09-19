@@ -7,7 +7,7 @@ uses numbers as property names.
 
 You can access elements via its indices, but not via index access, instead you use property access.
 
-```
+```dart
 a = (1, true)
 print(a.0) // "1"
 print(a.1) // "true"

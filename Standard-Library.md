@@ -1,0 +1,1 @@
+The standard library contains many common functions.

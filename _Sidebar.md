@@ -1,8 +1,4 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
-
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+1.[Home]([https://github.com/<Username>/](https://github.com/%3CUsername%3E/)<Project Name>/wiki)
++ [<FirstPageName>]([https://github.com/<Username>/](https://github.com/%3CUsername%3E/)<Project Name>/wiki/<FirstPageName>)
++ [<SecondPageName>]([https://github.com/<Username>/](https://github.com/%3CUsername%3E/)<Project Name>/wiki/<SecondPageName>)
++ [<ThirdPageName>]([https://github.com/<Username>/](https://github.com/%3CUsername%3E/)<Project Name>/wiki/<ThirdPageName>)
